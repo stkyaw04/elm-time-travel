@@ -1,0 +1,8 @@
+Adding my own features was super rewarding even when it was the simplest of additions. I actually wanted to do much more but due to time constraints, it
+will have to stay as dream goals when I can revisit. My favorite part was developing through debugging because I was amused after every error message. At first, 
+I had to remember to update every spot that returned a new state but it quickly became intuitive after a short while. I think this architecture is actually
+very helpful and useful because it helped me gain a deeper understanding of the codebase because I had to truly understand every area a function or a variable
+affected each part.
+
+I think it would be cool to see this time travel feature in a game that uses the time travel as a mechanism and it would be super fun implementing that in
+Elm or other functional programming languages. 
